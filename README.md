@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=190&section=header&text=Zayd%20Ansari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Generative%20AI%20%C2%B7%20Data%20Engineering&descAlignY=58&descSize=18" alt="Zayd Ansari" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Live-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-theta-pearl-6w6c26ezsk.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansari-zayd-ahmed-a39a59230)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Live-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://zayd-ansari-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansari-zayd-ahmed)
 [![Email](https://img.shields.io/badge/Email-ahmedansarizayd%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedansarizayd@gmail.com)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-Ansari__Zayd-ffa116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ansari_Zayd/)
@@ -17,13 +17,14 @@
 
 ## 👋 About me
 
-I'm a **Software Engineer Trainee (Data Science) at [iLink Digital](https://www.ilink-digital.com/)**, building LLM-powered applications, MCP-based tool-calling agents and Azure data infrastructure. Before that, I built Microsoft Fabric pipelines and Power BI dashboards as a Consultant Intern.
+I'm a **Software Engineer (Data Science) at [iLink Digital](https://www.ilink-digital.com/)**, building LLM-powered applications, MCP-based tool-calling agents and Azure data infrastructure. Previously, I delivered Microsoft Fabric pipelines and Power BI dashboards as a Consultant Intern.
 
 - 🤖 **Now:** fine-tuning small open-source LLMs (LoRA/QLoRA) for Power BI semantic-model automation over MCP
 - 🏗️ **Day to day:** FastAPI backends, Azure SQL, embedding and retrieval pipelines, Copilot Studio agents
+- 🏅 **2nd Place — iLink Digital AI Hackathon (Aug 2026)** for an Azure AI–powered automated test suite (visual UI validation & semantic testing)
+- 🏆 **Smart India Hackathon 2023 Finalist** (top 2% of 51,000 ideas)
+- 💡 **Patent holder** and **co-author of 3 peer-reviewed publications**
 - 🎓 B.Tech in Electronics & Telecommunication, VIT Pune (CGPA 8.86)
-- 🏆 Smart India Hackathon 2023 finalist (top 2% of 51,000 ideas)
-- 💡 Patent holder and co-author of 3 peer-reviewed publications
 - 📍 Pune, India · open to **Software Engineering, Generative AI and Data Engineering** roles
 
 ---
@@ -45,8 +46,8 @@ More on my [repositories tab](https://github.com/AnsariZayd?tab=repositories).
 
 ## 🛠️ Tech stack
 
-**Generative AI:** LLMs · RAG · Embeddings · AI Agents · Multi-Agent Systems · Tool Calling · MCP · Prompt Engineering · LLM Evaluation
-**LLM engineering:** LoRA · QLoRA · PEFT · Hugging Face · GGUF · Ollama · AutoGen
+**Generative AI:** LLMs · RAG · Embeddings · AI Agents · Multi-Agent Systems · Tool Calling · MCP · Prompt Engineering · LLM Evaluation  
+**LLM engineering:** LoRA · QLoRA · PEFT · Hugging Face · GGUF · Ollama · AutoGen  
 **Data & cloud:** Microsoft Fabric · Databricks · PySpark · Azure SQL · Azure AI Services · Power BI · Medallion Architecture · SCD Type 2
 
 <p>
@@ -63,7 +64,7 @@ More on my [repositories tab](https://github.com/AnsariZayd?tab=repositories).
 - **Databricks** Certified Generative AI Engineer Associate · Aug 2025
 - Microsoft Certified: **Fabric Analytics Engineer Associate** · Jun 2025
 - **Deep Learning Specialization** (DeepLearning.AI) · Jun 2025
-- More on my [LinkedIn](https://www.linkedin.com/in/ansari-zayd-ahmed-a39a59230) and portfolio
+- More on my [LinkedIn](https://www.linkedin.com/in/ansari-zayd-ahmed) and [portfolio](https://zayd-ansari-portfolio.vercel.app/)
 
 ## 📄 Publications & patent
 
