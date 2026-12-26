@@ -2,7 +2,7 @@
 
 **Software Engineer at [iLink Digital](https://www.ilink-digital.com/) · Pune, India**
 
-I build AI agents and retrieval systems in Python. My work spans Model Context Protocol (MCP) tools for Power BI, retrieval-augmented generation (RAG) and local inference with fine-tuned language models.
+I build AI agents and retrieval systems in Python. I use the Model Context Protocol (MCP) to connect language models to Power BI, build retrieval-augmented generation (RAG) workflows that cite their sources, and fine-tune local models with LoRA and QLoRA.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View%20Live-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://zayd-ansari-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansari-zayd-ahmed)
@@ -34,10 +34,10 @@ My academic work also includes a PyTorch diffusion experiment for synthetic ches
 
 ## Certifications
 
-- **Databricks Certified Generative AI Engineer Associate** · Oct 2025
-- **Microsoft Certified: Fabric Analytics Engineer Associate** · Jun 2025
+- [**Databricks Certified Generative AI Engineer Associate**](https://credentials.databricks.com/955870f5-a3bc-4767-b912-2e45e2e7b4ff) · Oct 2025
+- [**Microsoft Certified: Fabric Analytics Engineer Associate**](https://learn.microsoft.com/en-us/users/zaydansari-7528/credentials/e58359b6ce8295d9) · Jun 2025
 - **Microsoft Certified: Fabric Data Engineer Associate** · Aug 2026
-- **Microsoft Certified: Power BI Data Analyst Associate** · Oct 2025
+- [**Microsoft Certified: Power BI Data Analyst Associate**](https://learn.microsoft.com/en-us/users/zaydansari-7528/credentials/6f2e8b6eaf43d222) · Oct 2025
 - **GitHub Copilot** · May 2026
 - Deep Learning Specialization · DeepLearning.AI · Jun 2025
 
