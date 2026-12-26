@@ -1,54 +1,58 @@
-<div align="center">
+# Zayd Ansari
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=190&section=header&text=Zayd%20Ansari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Generative%20AI%20%C2%B7%20Data%20Engineering&descAlignY=58&descSize=18" alt="Zayd Ansari" width="100%"/>
+**Software Engineer at [iLink Digital](https://www.ilink-digital.com/) · Pune, India**
+
+I build AI agents and retrieval systems in Python. My work spans Model Context Protocol (MCP) tools for Power BI, retrieval-augmented generation (RAG) and local inference with fine-tuned language models.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View%20Live-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://zayd-ansari-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansari-zayd-ahmed)
 [![Email](https://img.shields.io/badge/Email-ahmedansarizayd%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedansarizayd@gmail.com)
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Ansari__Zayd-ffa116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ansari_Zayd/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-ahmedansarizayd-00ea64?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ahmedansarizayd)
-[![Kaggle](https://img.shields.io/badge/Kaggle-ansarizaydahmed-20beff?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/ansarizaydahmed)
-![Profile views](https://komarev.com/ghpvc/?username=AnsariZayd&label=Profile%20views&color=4f46e5&style=flat-square)
+## Start here · [AI Software Architect](https://github.com/AnsariZayd/AI-Architect)
 
-</div>
+Give it a product brief and inspect the proposed modules, database relationships, API endpoints and risks. Five AutoGen agents split the design work. A critic can send individual parts back for revision.
 
----
+[Try the demo](https://ai-architect-gamma.vercel.app/) · [Trace the fallback logic](https://github.com/AnsariZayd/AI-Architect/blob/master/backend/app/services/agents/orchestrator.py) · [See the tests](https://github.com/AnsariZayd/AI-Architect/blob/master/backend/tests/test_generate_extras.py)
 
-## 👋 About me
+## What I build
 
-I'm a **Software Engineer (Data Science) at [iLink Digital](https://www.ilink-digital.com/)**, building LLM-powered applications, MCP-based tool-calling agents and Azure data infrastructure. Previously, I delivered Microsoft Fabric pipelines and Power BI dashboards as a Consultant Intern.
+- **AI agents for analytics.** I connected natural-language requests to Power BI semantic model operations through MCP. I built checks for tool arguments and evaluation cases for failed calls and retries.
+- **Local LLMs.** I fine-tuned small language models with LoRA and QLoRA for tasks such as schema discovery and DAX generation, then ran quantized GGUF models with Ollama.
+- **Document retrieval.** I built a Copilot Studio agent that retrieves relevant passages through a semantic search API and returns source references. My backend work includes FastAPI, Azure SQL, embeddings and indexing.
+- **Data engineering.** As a consultant intern, I built Microsoft Fabric pipelines and dimensional models for Power BI reporting.
 
-- 🤖 **Now:** fine-tuning small open-source LLMs (LoRA/QLoRA) for Power BI semantic-model automation over MCP
-- 🏗️ **Day to day:** FastAPI backends, Azure SQL, embedding and retrieval pipelines, Copilot Studio agents
-- 🏅 **2nd Place — iLink Digital AI Hackathon (Aug 2026)** for an Azure AI–powered automated test suite (visual UI validation & semantic testing)
-- 🏆 **Smart India Hackathon 2023 Finalist** (top 2% of 51,000 ideas)
-- 💡 **Patent holder** and **co-author of 3 peer-reviewed publications**
-- 🎓 B.Tech in Electronics & Telecommunication, VIT Pune (CGPA 8.86)
-- 📍 Pune, India · open to **Software Engineering, Generative AI and Data Engineering** roles
+## More projects
 
----
+| Project | Engineering focus |
+| --- | --- |
+| [Topic subscriptions](https://github.com/AnsariZayd/Publisher-Subscriber_notification_System) | A Flask API that deduplicates subscribers and previews the recipients for a topic |
+| [Movie recommender](https://github.com/AnsariZayd/Netflix-Movie-Recommendation-Sysytem-with-simple-GUI) | Content retrieval with scikit-learn, cosine similarity and Streamlit |
+| [MediBook](https://doctor-appointment-automation.vercel.app/doctor/login) | Appointment scheduling, slot locking and Google Calendar integration. The portal requires sign-in. |
+| [Renewable energy trading](https://github.com/AnsariZayd/RenewableEnergyTrading) | A blockchain-based energy trading project |
 
-## 🚀 Featured projects
+My academic work also includes a PyTorch diffusion experiment for synthetic chest X-ray images. [Browse all public repositories](https://github.com/AnsariZayd?tab=repositories).
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **AI Software Architect** | 5-agent system with a critic-driven self-correction loop that turns plain-text requirements into specs, schemas, REST APIs and risk analysis | AutoGen, Groq, FastAPI, React, Docker | [Code](https://github.com/AnsariZayd/AI-Architect) · [Live](https://ai-architect-gamma.vercel.app) |
-| **MediBook** | WhatsApp appointment platform with transaction-safe slot locking, Google Calendar sync, reminders and a React doctor portal | React, JWT, APScheduler | [Live](https://doctor-appointment-automation.vercel.app/doctor/login) |
-| **iLink Tab-PBI** | Fine-tuned 3B–4B LLM + Power BI Modeling MCP server for stateful, multi-turn semantic-model tool calling | LoRA/QLoRA, MCP, Ollama, GGUF | Work project |
-| **Copilot Studio RAG Agent** | Enterprise agent using GPT-4.1 mini and Claude Sonnet with Power Automate and an Azure-hosted semantic search API | Copilot Studio, Power Automate, Azure | Work project |
-| **Synthetic Chest X-Ray Generation** | Diffusion-model pipeline for synthetic medical images, distributed PyTorch training | PyTorch, Streamlit, Flask | [Code](https://github.com/AnsariZayd/Synthetic-Data-Generation-Chest-X-Ray-Images) |
-| **Renewable Energy Trading** | Blockchain-based renewable energy trading platform | Blockchain, JavaScript | [Code](https://github.com/AnsariZayd/RenewableEnergyTrading) |
+## Certifications
 
-More on my [repositories tab](https://github.com/AnsariZayd?tab=repositories).
+- **Databricks Certified Generative AI Engineer Associate** · Oct 2025
+- **Microsoft Certified: Fabric Analytics Engineer Associate** · Jun 2025
+- **Microsoft Certified: Fabric Data Engineer Associate** · Aug 2026
+- **Microsoft Certified: Power BI Data Analyst Associate** · Oct 2025
+- **GitHub Copilot** · May 2026
+- Deep Learning Specialization · DeepLearning.AI · Jun 2025
 
----
+## Background
 
-## 🛠️ Tech stack
+I studied Electronics and Telecommunication Engineering at VIT Pune. I was a Smart India Hackathon 2023 finalist and placed second in the 2026 iLink Digital AI Hackathon for work on visual and semantic testing with Azure AI.
 
-**Generative AI:** LLMs · RAG · Embeddings · AI Agents · Multi-Agent Systems · Tool Calling · MCP · Prompt Engineering · LLM Evaluation  
-**LLM engineering:** LoRA · QLoRA · PEFT · Hugging Face · GGUF · Ollama · AutoGen  
-**Data & cloud:** Microsoft Fabric · Databricks · PySpark · Azure SQL · Azure AI Services · Power BI · Medallion Architecture · SCD Type 2
+I co-authored three publications on robotics and energy systems and hold a patent for a microcontroller-based microgrid simulation. [Publications and professional background](https://www.linkedin.com/in/ansari-zayd-ahmed/)
+
+<details>
+<summary>More tools, coding profiles and GitHub activity</summary>
+
+**AI and backend** · Python, SQL, FastAPI, AutoGen, Hugging Face, PEFT, Ollama, Flask, Docker
+
+**Data and cloud** · Microsoft Fabric, PySpark, Databricks, Azure SQL, Azure AI Services, Power BI
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,cpp,js,react,fastapi,flask,docker,git,github,azure,mysql,pytorch,tensorflow,opencv,pandas,sklearn,linux,postman&perline=10" alt="Tech stack" />
@@ -56,28 +60,16 @@ More on my [repositories tab](https://github.com/AnsariZayd?tab=repositories).
 
 ---
 
-## 📜 Certifications
-
-- Microsoft Certified: **Fabric Data Engineer Associate** · Aug 2026
-- Microsoft Certified: **GitHub Copilot** · May 2026
-- Microsoft Certified: **Power BI Data Analyst Associate** · Oct 2025
-- **Databricks** Certified Generative AI Engineer Associate · Aug 2025
-- Microsoft Certified: **Fabric Analytics Engineer Associate** · Jun 2025
-- **Deep Learning Specialization** (DeepLearning.AI) · Jun 2025
-- More on my [LinkedIn](https://www.linkedin.com/in/ansari-zayd-ahmed) and [portfolio](https://zayd-ansari-portfolio.vercel.app/)
-
-## 📄 Publications & patent
-
-- **Patent:** *A Simulation of Microgrid System Using Microcontroller* — Application No. 2024/09335, issued Jun 2025
-- **3 co-authored publications** (Elsevier, IJRES, IJSREM, 2024) on AI-driven robotic control and renewable-energy / microgrid systems
-
----
+[![LeetCode](https://img.shields.io/badge/LeetCode-Ansari__Zayd-ffa116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ansari_Zayd/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-ahmedansarizayd-00ea64?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ahmedansarizayd)
+[![Kaggle](https://img.shields.io/badge/Kaggle-ansarizaydahmed-20beff?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/ansarizaydahmed)
+![Profile views](https://komarev.com/ghpvc/?username=AnsariZayd&label=Profile%20views&color=4f46e5&style=flat-square)
 
 ## 📈 GitHub activity
 
 <p align="center">
   <a href="https://github.com/AnsariZayd?tab=followers"><img src="https://img.shields.io/github/followers/AnsariZayd?style=for-the-badge&logo=github&color=4f46e5&labelColor=1e293b" alt="Followers" /></a>
-  <a href="https://github.com/AnsariZayd?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-40-0ea5e9?style=for-the-badge&logo=github&labelColor=1e293b" alt="Repositories" /></a>
+  <a href="https://github.com/AnsariZayd?tab=repositories"><img src="https://img.shields.io/badge/Browse-repositories-0ea5e9?style=for-the-badge&logo=github&labelColor=1e293b" alt="Repositories" /></a>
 </p>
 
 <p align="center">
@@ -101,4 +93,4 @@ More on my [repositories tab](https://github.com/AnsariZayd?tab=repositories).
   </picture>
 </p>
 
-<p align="center"><i>Let's build something intelligent together. 🚀</i></p>
+</details>
